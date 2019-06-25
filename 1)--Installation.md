@@ -1,7 +1,7 @@
 # Installation
 ## Clone the project
 ```
-git clone https://github.com/flyingrub/scdl.git
+git clone https://github.com/resolume/ffgl.git
 ```
 
 If you don't know anything about git the simplest way is to download and unzip [this](https://github.com/flyingrub/FFGL-plugin-quickstart/archive/master.zip) archive.
